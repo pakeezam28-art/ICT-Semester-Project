@@ -1,0 +1,130 @@
+
+    :root {
+      --navy: #1B3A6B;
+      --orange: #C8763A;
+      --sky: #8EC5E8;
+      --grey: #8A8F98;
+      --light-grey: #E9ECF0;
+      --background: #F7F8FA;
+      --white: #FFFFFF;
+      --text: #1A1F2B;
+      --muted: #5C6370;
+    }
+
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+     
+    }
+
+ 
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--light-grey);
+       line-height: 1.2;
+    }
+
+    .container{
+      width: 90%;
+      margin: auto;
+    }
+
+    .navbar {
+      min-height: 75px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo {
+      width: 49px;
+      height: 49px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .logo-text h3 {
+      margin: 0;
+      color: var(--navy);
+      font-size: 15px;
+    }
+
+    .logo-text p {
+      margin: 2px 0 0;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 15px;
+    }
+
+    nav a:hover {
+      color: var(--orange);
+      border-bottom: 2px solid var(--orange);
+      transition:  all 0.5s ease;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--orange);
+      color: var(--white);
+      text-decoration: none;
+      border: none;
+      border-radius: 7px;
+      padding: 10px 16px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .button:hover {
+      background: #9e5827;
+      color: var(--white);
+    }
+
+
+  
+    footer {
+      background: var(--navy);
+      color: var(--white);
+      padding: 25px 0;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    footer h3 {
+      margin: 0 0 8px;
+      font-size: 13px;
+    }
+
+    footer p,
+    footer a {
+      margin: 4px 0;
+      color: #E1E8F2;
+      font-size: 12px;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--sky);
+    }

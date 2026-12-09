@@ -1,0 +1,83 @@
+
+:root {
+      --navy: #1B3A6B;
+      --orange: #C8763A;
+      --sky: #8EC5E8;
+      --grey: #8A8F98;
+      --light-grey: #E9ECF0;
+      --background: #F7F8FA;
+      --white: #FFFFFF;
+      --text: #1A1F2B;
+      --muted: #5C6370;
+      --light-grey: #E9ECF0;
+        --background: #F5F7F9;
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+    body {
+      margin: 0;
+      background-color: #f4f6f9;
+      line-height: 1.6;
+    }
+    
+    .container2 {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+
+    .hero {
+      background-color: var(--navy);
+      color: white;
+      padding: 50px 0;
+      border-radius: 8px;
+    }
+    .hero h1 {
+      margin-top: 0;
+      font-size: 32px;
+    }
+    
+    
+    section {
+      padding: 30px 0;
+    }
+    section h2{
+      color: var(--navy);
+      font-size: 24px;
+    }
+
+    section h3{
+      color: var(--orange);
+      font-size: 23px;
+    }
+
+    .card {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      flex: 1;
+      text-align: center;
+      min-width: 260px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    section h4{
+      margin-top: 15px;
+      font-size: 18px;
+      color: var(--orange);
+    }
+    .card:hover {
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transform: translateY(-4px);
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+
+
+    
+  

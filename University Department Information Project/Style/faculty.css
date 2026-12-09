@@ -1,0 +1,82 @@
+:root {
+      --navy: #1B3A6B;
+      --orange: #C8763A;
+      --sky: #8EC5E8;
+      --grey: #8A8F98;
+      --light-grey: #E9ECF0;
+      --background: #F7F8FA;
+      --white: #FFFFFF;
+      --text: #1A1F2B;
+      --muted: #5C6370;
+      --light-grey: #E9ECF0;
+        --background: #F5F7F9;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    body {
+      margin: 0;
+      background-color: #f4f6f9;
+      color: #333;
+    }
+    /* Centers content and adds left/right margins */
+    .containerFaculty {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    /* Dark Blue Hero Banner */
+    .hero {
+      background-color: var(--navy);
+      color: white;
+      padding: 50px 0;
+    }
+    .hero h1 {
+      margin-top: 0;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+  
+    section {
+      padding: 10px 0;
+    }
+    section h2, section h3 {
+      color: #1c355e;
+      font-size: 24px;
+    }
+
+    .row {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      flex: 1;
+      overflow: hidden;
+      min-width: 260px;
+      text-align: center;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+    .card h4{
+      color: var(--navy);
+      font-size: 20px;
+      margin: 10px 0;
+    }
+    .card img{
+      object-fit: contain;
+      object-position: center;
+    }
+
+    .card:hover {
+      box-shadow: 0 7px 9px rgba(0, 0, 0, 0.1);
+      cursor: pointer;
+      transform: translateY(-5px);
+      transition: all 0.3s ease-in-out;
+    }
