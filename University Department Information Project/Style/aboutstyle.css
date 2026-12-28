@@ -76,6 +76,16 @@
       transition: all 0.3s ease;
       cursor: pointer;
     }
+    @media (max-width: 800px) {
+  .container2 {
+    flex-direction: column;
+  }
+
+  .container2 img {
+    max-width: 100%;
+    height: auto;
+  }
+}
 
 
 

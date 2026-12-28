@@ -97,3 +97,8 @@
     .details{
       font-size: 14px;
     }
+    @media (max-width: 800px) {
+  .programs {
+    flex-direction: column;
+  }
+}

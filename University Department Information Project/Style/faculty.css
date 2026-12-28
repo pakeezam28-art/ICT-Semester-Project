@@ -80,3 +80,8 @@
       transform: translateY(-5px);
       transition: all 0.3s ease-in-out;
     }
+    @media (max-width: 800px) {
+  .containerFaculty section > div {
+    flex-direction: column;
+  }
+}
